@@ -1017,7 +1017,7 @@ const order = {
 // ===============================
 
 document.getElementById("vendorDemo").onclick = () => {
-    window.location.href = "https://yaswanth0219.github.io/Campus-Bite/vendor/";
+    window.location.href = "vendor/index.html";
 };
 
 
