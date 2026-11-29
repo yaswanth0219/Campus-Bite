@@ -157,7 +157,7 @@ nav a {
     justify-content: center;
     gap: 12px;
     padding: 14px 25px;
-    background: #246b45;
+    background: rgb(255, 52, 16);
     color: #fff;
     border: 1px solid #246b45;
     border-radius: 12px;
@@ -184,6 +184,15 @@ nav a {
 .browse-food-btn:focus-visible {
     outline: 3px solid #9ac5a7;
     outline-offset: 4px;
+}
+.browse-food-btn span {
+    font-size: 19px;
+    transition: transform 0.25s ease;
+}
+
+
+.browse-food-btn:hover span {
+    transform: translate(3px, -3px);
 }
 .text-link {
     color: var(--ink);
@@ -1937,36 +1946,6 @@ body.searching #menu {
     margin-top: 28px;
 }
 
-.browse-food-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 22px;
-    padding: 15px 23px;
-    background: #246b45;
-    color: white;
-    border-radius: 12px;
-    font-size: 15px;
-    font-weight: 700;
-    text-decoration: none;
-    box-shadow: 0 5px 15px rgba(36, 107, 69, 0.18);
-    transition: 0.25s ease;
-}
-
-.browse-food-btn span {
-    font-size: 19px;
-    transition: transform 0.25s ease;
-}
-
-.browse-food-btn:hover {
-    background: #195637;
-    transform: translateY(-3px);
-    box-shadow: 0 9px 20px rgba(36, 107, 69, 0.24);
-}
-
-.browse-food-btn:hover span {
-    transform: translate(3px, -3px);
-}
 
 .text-link {
     display: inline-flex;
