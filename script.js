@@ -1017,9 +1017,8 @@ const order = {
 // ===============================
 
 document.getElementById("vendorDemo").onclick = () => {
-    window.location.href = "vendor/index.html";
+    window.location.href = "vendor/";
 };
-
 
 // ===============================
 // START WEBSITE
