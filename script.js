@@ -389,13 +389,17 @@ document.addEventListener("click", () => {
 });
 
 async function signInWithGoogle() {
-
-    await supabaseClient.auth.signInWithOAuth({
+    const { error } = await supabaseClient.auth.signInWithOAuth({
         provider: "google",
         options: {
-            redirectTo: window.location.href
+            redirectTo: "https://yaswanth0219.github.io/Campus-Bite/"
         }
     });
+
+    if (error) {
+        console.error("Google sign-in error:", error);
+        alert("Couldn't sign in: " + error.message);
+    }
 }
 
 async function signOutUser() {
@@ -1019,7 +1023,6 @@ const order = {
 document.getElementById("vendorDemo").onclick = () => {
     window.location.href = "vendor/";
 };
-
 // ===============================
 // START WEBSITE
 // ===============================
