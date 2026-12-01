@@ -392,7 +392,10 @@ async function signInWithGoogle() {
     const { error } = await supabaseClient.auth.signInWithOAuth({
         provider: "google",
         options: {
-            redirectTo: "https://yaswanth0219.github.io/Campus-Bite/"
+            redirectTo: "https://yaswanth0219.github.io/Campus-Bite/",
+            queryParams: {
+                prompt: "select_account"
+            }
         }
     });
 
